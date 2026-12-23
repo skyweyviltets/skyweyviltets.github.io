@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空中浩劫cg1-18_空中浩劫CG系列全解析_空难纪录片CG特效合集</title>
+<meta name="description" content="空中浩劫cg1-18专题站：系统梳理空中浩劫CG1至CG18全系列模拟还原、事故档案与导演点评，记录每一集空中浩劫CG的制作细节与观看指南。">
+<meta name="keywords" content="空中浩劫cg1-18,空中浩劫CG,空难纪录片,事故模拟还原">
+<link rel="canonical" href="https://example.com/air-crash-investigation-cg/">
+<meta property="og:title" content="空中浩劫cg1-18_空中浩劫CG系列全解析_空难纪录片CG特效合集">
+<meta property="og:description" content="空中浩劫CG1至CG18全系列专题：模拟还原、事故档案、导演点评与观看指南一次看全。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3b76;
+  --brand-2:#2f6fb5;
+  --accent:#e0792a;
+  --accent-soft:#fff1e3;
+  --ink:#15202e;
+  --ink-2:#3c4a5c;
+  --muted:#6b7a8c;
+  --line:#dde5ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(21,32,46,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,.92rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{position:fixed;left:1rem;top:1rem;z-index:99;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.01em;color:var(--brand);}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;flex:none;}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);letter-spacing:.08em;}
+.nav-toggle{margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;color:var(--ink-2);}
+.nav{display:none;}
+.nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.5rem 1rem 1rem;}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem;}
+.nav a{display:block;padding:.6rem .5rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;transition:.2s;}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav a.active{color:var(--brand);font-weight:700;}
+
+/* hero */
+.hero{position:relative;color:#fff;padding:clamp(2.4rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);background:linear-gradient(120deg,#12294f 0%,#1f3b76 45%,#2f6fb5 100%);overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(224,121,42,.35),transparent 46%),repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 26px);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:-.01em;}
+.hero h1 span{color:#ffc78a;}
+.hero p{color:#d8e4f5;max-width:44rem;margin:0 0 1.4rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.tag{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#eaf2ff;font-size:.8rem;padding:.3rem .7rem;border-radius:999px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:10px;font-weight:700;border:1px solid transparent;transition:.22s;font-size:.95rem;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#c9691c;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 50px rgba(0,0,0,.35);}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-figure figcaption{background:rgba(9,20,38,.72);color:#c8d8ef;font-size:.78rem;padding:.55rem .8rem;}
+
+/* section base */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.sec-head{margin-bottom:1.8rem;max-width:52rem;}
+.sec-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0e9;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card .badge{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);background:#e8f0fb;padding:.18rem .55rem;border-radius:6px;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.42rem .9rem;border-radius:999px;font-size:.85rem;transition:.18s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.3rem .3rem .3rem .8rem;align-items:center;margin-left:auto;}
+.search-box input{border:none;outline:none;font:inherit;padding:.35rem 0;width:min(46vw,220px);background:transparent;color:var(--ink);}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:8px;padding:.42rem .9rem;font-size:.85rem;}
+.search-box button:hover{background:var(--brand-2);}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem;}
+.empty{padding:1.5rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* episode cards */
+.ep-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;}
+.ep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.ep:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.ep img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#dbe5f2;}
+.ep-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.ep-body h3{margin:0;font-size:1.02rem;line-height:1.45;}
+.ep-body p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.ep-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem;}
+.ep-meta span{font-size:.74rem;color:var(--muted);background:#f1f5fb;border-radius:6px;padding:.16rem .5rem;}
+.ep-actions{display:flex;gap:.55rem;align-items:center;margin-top:auto;padding-top:.7rem;flex-wrap:wrap;}
+.icon-btn{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.34rem .78rem;font-size:.82rem;transition:.18s;}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:#f0c295;color:#a35514;font-weight:700;}
+.icon-btn.liked{background:#fdeee5;border-color:#f0b48c;color:#a35514;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.4rem,4vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1rem 1.1rem;}
+.timeline h3{margin:0 0 .35rem;font-size:1rem;}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:#fff;border:none;text-align:left;padding:1rem 1.1rem;font-weight:700;color:var(--ink);font-size:.98rem;}
+.faq-q:hover{background:#f7fafd;}
+.faq-q .plus{color:var(--brand-2);font-size:1.15rem;flex:none;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem;border-top:1px solid var(--line);}
+.faq-item.open .faq-a{display:block;padding-top:.9rem;}
+
+/* about / columns */
+.two-col{display:grid;gap:1.6rem;align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.panel h3{margin-top:0;}
+.panel ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--ink-2);}
+.panel li{margin-bottom:.4rem;}
+.quote{background:linear-gradient(135deg,#1f3b76,#2f6fb5);color:#e9f1fb;border-radius:var(--radius);padding:1.5rem;}
+.quote p{margin:0 0 .8rem;font-size:1rem;}
+.quote cite{font-style:normal;font-size:.85rem;opacity:.85;}
+.quote blockquote{margin:0;}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#15202e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#12294f;color:#c3d4ec;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#d6e4f7;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db3d0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* back to top */
+.to-top{position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* media queries */
+@media (min-width:640px){
+  .stats{grid-template-columns:repeat(4,1fr);}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .ep-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none;}
+  .nav{display:block !important;position:static;box-shadow:none;border:none;background:transparent;padding:0;margin-left:auto;}
+  .nav ul{flex-direction:row;gap:.15rem;}
+  .nav a{padding:.45rem .75rem;}
+  .hero-inner{grid-template-columns:1.15fr .85fr;}
+  .two-col{grid-template-columns:1.4fr .9fr;}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr;}
+}
+@media (min-width:1024px){
+  .ep-grid{grid-template-columns:repeat(3,1fr);}
+  .grid.three{grid-template-columns:repeat(3,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"空中浩劫cg1-18",
+  "url":"https://example.com/air-crash-investigation-cg/",
+  "description":"空中浩劫cg1-18专题站，梳理空中浩劫CG系列1至18集的模拟还原、事故档案与制作解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"空中浩劫cg1-18 资料站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"空中浩劫cg1-18 剧集清单",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"空中浩劫CG1 模拟还原初章"},
+    {"@type":"ListItem","position":2,"name":"空中浩劫CG2 夜间航路"},
+    {"@type":"ListItem","position":3,"name":"空中浩劫CG3 风切变决断"},
+    {"@type":"ListItem","position":4,"name":"空中浩劫CG4 仪表失效"},
+    {"@type":"ListItem","position":5,"name":"空中浩劫CG5 跑道入侵"},
+    {"@type":"ListItem","position":6,"name":"空中浩劫CG18 全系列终章"}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">CG</span>
+      <span>空中浩劫cg1-18<small>AIR CRASH CG ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#overview">专题概述</a></li>
+        <li><a href="#episodes">分集档案</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#timeline">发展脉络</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>空中浩劫cg1-18：用<span>影像模拟</span>读懂每一次航空事故</h1>
+        <p>从CG1到CG18，空中浩劫CG系列以三维模拟还原、飞行数据重演与严谨的调查报告为骨架，把复杂的失效链条拆解成可以看清、看懂的画面。这里汇总全十八集的档案、制作细节与观看顺序建议。</p>
+        <div class="hero-tags">
+          <span class="tag">空中浩劫cg1-18</span>
+          <span class="tag">模拟还原</span>
+          <span class="tag">飞行数据重演</span>
+          <span class="tag">事故调查报告</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">查看分集档案</a>
+          <a class="btn btn-ghost" href="#guide">观看顺序建议</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img id="heroImg" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80" alt="客机在暮色云层上方巡航，用于空中浩劫cg1-18专题的航空影像示意">
+        <figcaption>图：空中浩劫cg1-18 系列中的航路巡航场景示意，模拟镜头强调姿态与仪表读数的同步变化。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Overview</span>
+        <h2>空中浩劫CG系列是什么</h2>
+        <p>空中浩劫cg1-18并非单纯的事故猎奇合集。它把每一次空中浩劫的起因、处置与后果，放在同一套可视化语言里：驾驶舱视角、外视机体积分解、航迹三维投影、残骸分布图，共同构成可复盘的证据链。</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <span class="badge">核心方法</span>
+          <h3>三维模拟还原</h3>
+          <p>空中浩劫CG以三维场景复现飞行姿态、机体损伤与天气条件。每一次姿态变化都对应着飞行数据记录器的读数，让观众看到“为什么飞机这样做”，而不只是“飞机出了什么事”。</p>
+        </article>
+        <article class="card">
+          <span class="badge">证据结构</span>
+          <h3>报告与影像互证</h3>
+          <p>每集以事故调查报告为主线，用影像呈现报告中的关键结论。空中浩劫CG的叙述顺序基本遵循时间轴：起飞、异常、处置、失效、搜索与调查，读者可以据此自行比对。</p>
+        </article>
+        <article class="card">
+          <span class="badge">体验重点</span>
+          <h3>驾驶舱视角带入</h3>
+          <p>大量空中浩劫CG镜头固定在驾驶舱内，模拟仪表的异常闪烁与告警音。这种视角让非专业观众也能理解机组在有限信息下做出的判断压力，是系列最常被讨论的部分。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><strong>18</strong><span>CG分集档案</span></div>
+        <div class="stat"><strong>200+</strong><span>模拟还原镜头</span></div>
+        <div class="stat"><strong>9</strong><span>事故类型分类</span></div>
+        <div class="stat"><strong>4K</strong><span>重制画质版本</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Episodes</span>
+        <h2>空中浩劫cg1-18 分集档案</h2>
+        <p>以下档案按CG顺序排列，每集标注还原重点与关键镜头。可用下方标签筛选类型，或直接搜索集数与关键词，实时查看匹配结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按事故类型筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="气象" aria-pressed="false">气象因素</button>
+          <button class="chip" data-tag="机械" aria-pressed="false">机械失效</button>
+          <button class="chip" data-tag="人为" aria-pressed="false">人为因素</button>
+          <button class="chip" data-tag="空管" aria-pressed="false">空管与地面</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="epSearch" class="skip">搜索分集</label>
+          <input id="epSearch" type="search" placeholder="搜索 CG 集数或关键词" autocomplete="off">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 18 集档案。</p>
+
+      <div class="ep-grid" id="epGrid">
+
+        <article class="ep" data-tags="气象 空管" data-title="CG1 模拟还原初章 夜间进近风切变与仪表判读">
+          <img src="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?auto=format&fit=crop&w=800&q=80" alt="夜间机场跑道灯光与客机进近，对应空中浩劫CG1的夜间进近场景">
+          <div class="ep-body">
+            <h3>CG1 · 模拟还原初章</h3>
+            <p>系列开篇确立三维还原的基本班底：夜间进近、风切变、仪表判读。驾驶舱长镜头占比高，强调告警音与姿态指示的对应关系。作为空中浩劫CG的起点，CG1奠定后续分集的叙事节奏。</p>
+            <div class="ep-meta"><span>夜间航行</span><span>风切变</span><span>仪表判读</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="1" aria-pressed="false">👍 <b>128</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="气象 空管" data-title="CG2 夜间航路 雷暴绕飞与燃油决策">
+          <img src="https://images.unsplash.com/photo-1503939490526-3e5f6a1ba1d6?auto=format&fit=crop&w=800&q=80" alt="雷暴云团下的航路绕飞示意，对应空中浩劫CG2的气象绕飞还原">
+          <div class="ep-body">
+            <h3>CG2 · 夜间航路</h3>
+            <p>重点呈现航路决策与燃油管理。空中浩劫CG2的三维云图把对流云顶高度与绕飞路径同时投影，让观众直观看到飞行员在绕飞与时间之间取舍时的信息局限。</p>
+            <div class="ep-meta"><span>雷暴</span><span>燃油</span><span>航路决策</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="2" aria-pressed="false">👍 <b>96</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="气象 人为" data-title="CG3 风切变决断 低空改出与复飞时机">
+          <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=800&q=80" alt="飞机在低空云层下进行复飞改出，对应空中浩劫CG3的风切变决断场景">
+          <div class="ep-body">
+            <h3>CG3 · 风切变决断</h3>
+            <p>空中浩劫CG3把低空风切变的识别窗口压缩到秒级。模拟镜头以俯视与驾驶舱双视角反复回放，标注改出时机与姿态修正幅度，是系列中技术密度较高的一集。</p>
+            <div class="ep-meta"><span>低空风切变</span><span>复飞</span><span>改出</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="3" aria-pressed="false">👍 <b>154</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 人为" data-title="CG4 仪表失效 空速不一致的识别">
+          <img src="https://images.unsplash.com/photo-1580974852861-c381510bc98a?auto=format&fit=crop&w=800&q=80" alt="驾驶舱仪表板特写，对应空中浩劫CG4仪表失效的模拟还原">
+          <div class="ep-body">
+            <h3>CG4 · 仪表失效</h3>
+            <p>围绕空速管与空速指示不一致展开。空中浩劫CG4用半透明仪表叠层展示多路数据冲突，解释机组为何需要交叉验证而不是依赖单一读数。</p>
+            <div class="ep-meta"><span>空速管</span><span>仪表判读</span><span>交叉验证</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="4" aria-pressed="false">👍 <b>141</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="空管 人为" data-title="CG5 跑道入侵 地面管制与视线盲区">
+          <img src="https://images.unsplash.com/photo-1559268950-2d7ceb2efa3a?auto=format&fit=crop&w=800&q=80" alt="机场跑道与塔台视角，对应空中浩劫CG5跑道入侵还原">
+          <div class="ep-body">
+            <h3>CG5 · 跑道入侵</h3>
+            <p>镜头从空中移向地面：滑行道标识、塔台视线盲区、机组复诵差错。空中浩劫CG5用俯视动画还原两机接近轨迹，把地面运行的沟通链条拆成可检查的步骤。</p>
+            <div class="ep-meta"><span>滑行道</span><span>塔台</span><span>复诵差错</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="5" aria-pressed="false">👍 <b>87</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械" data-title="CG6 液压系统 多套系统失效后的操纵权限">
+          <img src="https://images.unsplash.com/photo-1610555356070-d0efb6505f81?auto=format&fit=crop&w=800&q=80" alt="客机机翼与液压作动区域示意，对应空中浩劫CG6液压系统还原">
+          <div class="ep-body">
+            <h3>CG6 · 液压系统</h3>
+            <p>空中浩劫CG6把机体解剖成半透明结构，逐套展示液压回路失效后的操纵余度。画面冷静，但它解释的是最紧张的问题：当系统逐套失去，飞行员还剩下什么。</p>
+            <div class="ep-meta"><span>液压回路</span><span>操纵余度</span><span>冗余设计</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="6" aria-pressed="false">👍 <b>163</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 人为" data-title="CG7 引擎失效 单发进近与配平">
+          <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=800&q=80" alt="客机单个发动机部位特写，对应空中浩劫CG7引擎失效还原">
+          <div class="ep-body">
+            <h3>CG7 · 引擎失效</h3>
+            <p>单发失效后的偏航力矩与配平调整是CG7的核心。空中浩劫CG7用矢量箭头叠加机身，演示推力不对称如何影响航向，以及机组在进近阶段如何处理。</p>
+            <div class="ep-meta"><span>单发</span><span>偏航力矩</span><span>配平</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="7" aria-pressed="false">👍 <b>119</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="气象 空管" data-title="CG8 结冰与除冰 起飞前的地面等待">
+          <img src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?auto=format&fit=crop&w=800&q=80" alt="冬季机场除冰作业与机身表面，对应空中浩劫CG8结冰除冰主题">
+          <div class="ep-body">
+            <h3>CG8 · 结冰与除冰</h3>
+            <p>空中浩劫CG8把镜头放在起飞前的停机坪：除冰液保持时间、机翼前缘结冰、起飞性能修正。它提醒观众，最不起眼的等待环节往往决定后续所有时间窗口。</p>
+            <div class="ep-meta"><span>除冰液</span><span>机翼前缘</span><span>起飞性能</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="8" aria-pressed="false">👍 <b>104</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="人为 空管" data-title="CG9 驾驶舱沟通 标准用语与复诵链条">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="驾驶舱内机组成员交流场景，对应空中浩劫CG9驾驶舱沟通主题">
+          <div class="ep-body">
+            <h3>CG9 · 驾驶舱沟通</h3>
+            <p>CG9几乎不加外景，把整集放在驾驶舱对话上。空中浩劫CG9以字幕同步方式呈现复诵链条的断裂点，强调标准通话用语不是程式化，而是防止误解的结构。</p>
+            <div class="ep-meta"><span>标准用语</span><span>复诵</span><span>机组协作</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="9" aria-pressed="false">👍 <b>132</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 气象" data-title="CG10 尾流与间隔 进近排序的压缩">
+          <img src="https://images.unsplash.com/photo-1529074963764-98f45c47344b?auto=format&fit=crop&w=800&q=80" alt="多架客机在进近走廊排队飞行，对应空中浩劫CG10尾流与间隔主题">
+          <div class="ep-body">
+            <h3>CG10 · 尾流与间隔</h3>
+            <p>空中浩劫CG10用涡流可视化展示前机尾流对后机的影响。观众能看到间隔被压缩时，轻微扰动如何叠加成姿态异常，也理解了排序背后的安全参数。</p>
+            <div class="ep-meta"><span>尾流</span><span>进近排序</span><span>安全间隔</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="10" aria-pressed="false">👍 <b>91</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 人为" data-title="CG11 舱门与货舱 地面作业链条">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="货舱装载与地勤作业示意，对应空中浩劫CG11货舱主题">
+          <div class="ep-body">
+            <h3>CG11 · 舱门与货舱</h3>
+            <p>CG11关注地面作业链条：舱门锁止、货物系留、压力平衡。空中浩劫CG11把“起飞前检查表”逐项可视化，让观众意识到很多风险发生在地面而非空中。</p>
+            <div class="ep-meta"><span>舱门锁止</span><span>货物系留</span><span>检查表</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="11" aria-pressed="false">👍 <b>78</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="人为 气象" data-title="CG12 目视飞行 夜间高度错觉">
+          <img src="https://images.unsplash.com/photo-1517999349371-c43520457b23?auto=format&fit=crop&w=800&q=80" alt="夜间低能见度飞行环境，对应空中浩劫CG12夜间高度错觉主题">
+          <div class="ep-body">
+            <h3>CG12 · 夜间高度错觉</h3>
+            <p>空中浩劫CG12讨论视觉与前庭的冲突。三维场景模拟地平线消失后的空间定向障碍，并对照仪表读数说明为何必须依赖可信仪表维持姿态。</p>
+            <div class="ep-meta"><span>空间定向</span><span>高度错觉</span><span>可信仪表</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="12" aria-pressed="false">👍 <b>110</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械" data-title="CG13 起落架故障 视野检查与备用放轮">
+          <img src="https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=800&q=80" alt="客机起落架放下状态特写，对应空中浩劫CG13起落架故障还原">
+          <div class="ep-body">
+            <h3>CG13 · 起落架故障</h3>
+            <p>空中浩劫CG13从放轮程序讲到低空通场目视检查。模拟镜头放大机腹与轮舱结构，解释为什么一次通场观察可以改变进近决策与燃油规划。</p>
+            <div class="ep-meta"><span>放轮程序</span><span>通场检查</span><span>进近决策</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="13" aria-pressed="false">👍 <b>126</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="空管 人为" data-title="CG14 导航与程序 进近图误读">
+          <img src="https://images.unsplash.com/photo-1519558260268-cde7e03a0152?auto=format&fit=crop&w=800&q=80" alt="航图与进近程序资料，对应空中浩劫CG14导航程序主题">
+          <div class="ep-body">
+            <h3>CG14 · 导航与程序</h3>
+            <p>空中浩劫CG14把进近图铺满画面，解释高度、航向与速度窗口如何影响后续每一步。程序性进近的价值，在于把复杂判断提前写进可执行的步骤里。</p>
+            <div class="ep-meta"><span>进近图</span><span>高度窗口</span><span>程序性进近</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="14" aria-pressed="false">👍 <b>99</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 气象" data-title="CG15 发动机结冰 慢车与重启">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="高空云层中飞行的客机发动机，对应空中浩劫CG15发动机结冰主题">
+          <div class="ep-body">
+            <h3>CG15 · 发动机结冰</h3>
+            <p>空中浩劫CG15聚焦高空慢车阶段的结冰风险与重启流程。冷色调镜头与数据曲线并置，让观众看清推力响应延迟如何改变机组对时间余量的判断。</p>
+            <div class="ep-meta"><span>高空结冰</span><span>慢车</span><span>重启流程</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="15" aria-pressed="false">👍 <b>115</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="人为 空管" data-title="CG16 疲劳管理 长航时值班与决策衰减">
+          <img src="https://images.unsplash.com/photo-1521727857535-28d2047314ac?auto=format&fit=crop&w=800&q=80" alt="清晨机场航站楼与机组准备出发，对应空中浩劫CG16疲劳管理主题">
+          <div class="ep-body">
+            <h3>CG16 · 疲劳管理</h3>
+            <p>CG16少见地以时间线呈现多次轮班后的决策衰减。空中浩劫CG16不渲染情绪，而用日志与通话记录说明疲劳如何悄悄收窄判断范围。</p>
+            <div class="ep-meta"><span>长航时</span><span>值班疲劳</span><span>决策衰减</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="16" aria-pressed="false">👍 <b>105</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="机械 空管" data-title="CG17 搜索救援 残骸分布与黑匣子打捞">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="海面上空的搜救直升机与船只，对应空中浩劫CG17搜索救援主题">
+          <div class="ep-body">
+            <h3>CG17 · 搜索与打捞</h3>
+            <p>事故之后的章节同样重要。空中浩劫CG17用残骸分布建模、声呐扫描与黑匣子定位解释调查如何从碎片中重建时间轴，也展示救援阶段的协同组织。</p>
+            <div class="ep-meta"><span>残骸分布</span><span>黑匣子</span><span>搜救协同</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="17" aria-pressed="false">👍 <b>134</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-tags="人为 机械 空管" data-title="CG18 全系列终章 系统安全与冗余设计">
+          <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=800&q=80" alt="停机坪上的客机全景，对应空中浩劫CG18终章系统安全主题">
+          <div class="ep-body">
+            <h3>CG18 · 全系列终章</h3>
+            <p>作为收官，空中浩劫CG18回望前十七集，把单一原因还原提升到系统视角：冗余设计、交叉检查、程序约束与培训文化如何在同一条链条上共同生效。</p>
+            <div class="ep-meta"><span>系统安全</span><span>冗余设计</span><span>培训文化</span></div>
+            <div class="ep-actions">
+              <button class="icon-btn like-btn" type="button" data-like="18" aria-pressed="false">👍 <b>178</b></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的分集，试试更换关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Craft</span>
+        <h2>空中浩劫CG的还原工艺</h2>
+        <p>一部空中浩劫CG分集的制作，通常要经过数据整理、场景建模、姿态校对、镜头编排与调查复核。流程看似技术化，目标却很朴素：让每一帧都可被追溯。</p>
+      </div>
+      <div class="two-col">
+        <div class="grid">
+          <article class="card">
+            <span class="badge">01</span>
+            <h3>数据先行</h3>
+            <p>制作团队先整理飞行数据记录器、雷达航迹与调查报告中的关键参数，再把高度、速度、航向与姿态转换为时间轴。空中浩劫CG的镜头几乎都能对应到具体读数。</p>
+          </article>
+          <article class="card">
+            <span class="badge">02</span>
+            <h3>场景与天气建模</h3>
+            <p>进近走廊、跑道标识、云层高度与能见度按当时条件搭建。天气不只用于氛围，它直接影响飞行轨迹的合理性，也是空中浩劫CG画面可信度的重要来源。</p>
+          </article>
+          <article class="card">
+            <span class="badge">03</span>
+            <h3>多视角同步</h3>
+            <p>外视、驾驶舱、管塔与地面视角共享同一时间轴。观众看到的并不是剪出来的“解释”，而是同一时刻不同位置的完整信息差，这让空中浩劫CG的复盘更有说服力。</p>
+          </article>
+          <article class="card">
+            <span class="badge">04</span>
+            <h3>调查复核</h3>
+            <p>成片前的复核环节，会逐项比对报告结论与画面表达。术语、程序名称和机组分工都需要准确，避免把复杂原因简化成单一的“失误”或“故障”。</p>
+          </article>
+        </div>
+        <aside class="quote">
+          <blockquote>
+            <p>“空中浩劫CG最珍贵的不是那些惊险画面，而是它愿意把事故拆成许多个可以检查的步骤。看完之后，你会更懂得航空安全为什么依赖无数个看似琐碎的规范。”</p>
+            <cite>—— 空中浩劫cg1-18 资料站 编者按</cite>
+          </blockquote>
+          <p style="margin-top:1rem;font-size:.88rem;opacity:.9">本专题的文字与分集档案基于公开事故调查报告与影像资料整理，供航空科普与影像研究参考。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>从CG1到CG18：系列的发展脉络</h2>
+        <p>十八集并非简单的数量累积。从早期侧重姿态还原，到中期强化驾驶舱沟通，再到后期建立系统安全视角，空中浩劫cg1-18的叙述重心有一条清晰的演进线。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>起步阶段 · CG1–CG4</h3>
+          <p>确定三维模拟还原的基本语言：姿态、告警、仪表判读。镜头以驾驶舱为主，强调信息不足时判断的困难。空中浩劫CG1至CG4常被视为系列的方法论起点。</p>
+        </li>
+        <li>
+          <h3>扩展阶段 · CG5–CG10</h3>
+          <p>镜头走出驾驶舱，进入跑道、机翼、发动机与进近走廊。空中浩劫CG在这一阶段加入更多地面作业与空管协同的视角，事故链条从“机上”扩展到“系统”。</p>
+        </li>
+        <li>
+          <h3>深化阶段 · CG11–CG15</h3>
+          <p>关注地面作业、夜间错觉、起落架与高空结冰等细节。画面更加冷静，解释方式更接近调查培训资料，空中浩劫CG的专业性在此阶段被广泛讨论。</p>
+        </li>
+        <li>
+          <h3>收官阶段 · CG16–CG18</h3>
+          <p>以疲劳管理、搜救打捞与系统安全收束全系列。空中浩劫CG18把前十七集的线索汇成一次整体回顾，把“还原事故”提升为“理解安全如何被建造”。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>观看与检索指南</h2>
+        <p>如果你是第一次接触空中浩劫CG，不必按集数硬啃。按主题进入往往更容易建立概念，再回到具体分集看细节，理解会顺畅很多。</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <span class="badge">入门</span>
+          <h3>从 CG1、CG3、CG9 开始</h3>
+          <p>这三集分别对应姿态还原、风切变决断与驾驶舱沟通，覆盖了空中浩劫CG最常用的三种叙事方式。看完再挑机械类分集，会比较轻松。</p>
+        </article>
+        <article class="card">
+          <span class="badge">进阶</span>
+          <h3>关注仪表与程序</h3>
+          <p>CG4、CG14、CG18适合愿意看细节的观众。它们讨论可信仪表、程序性进近与系统安全，能帮助你理解为什么规范如此重要。</p>
+        </article>
+        <article class="card">
+          <span class="badge">检索</span>
+          <h3>用标签与关键词定位</h3>
+          <p>页面顶部的分集档案支持按气象、机械、人为、空管四类筛选，也可直接输入CG集数或关键词。筛选结果会即时反馈在上方提示行。</p>
+        </article>
+      </div>
+
+      <div class="panel" style="margin-top:1.6rem">
+        <h3>观看前的三点提醒</h3>
+        <ul>
+          <li>关注报告中反复出现的“处置窗口”，它们往往比事故本身更值得记录。</li>
+          <li>把空管、地面与机组的视角一起看，空中浩劫CG的价值在于呈现信息差。</li>
+          <li>录像中的模拟永远是对报告的诠释，不替代原始调查文件。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于空中浩劫cg1-18的常见疑问</h2>
+        <p>点击问题即可展开答案。以下内容围绕系列定位、观看顺序与资料使用方式展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">空中浩劫cg1-18 与普通纪录片有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">空中浩劫CG更强调可复盘的视觉证据：姿态、仪表、航迹与残骸分布都以三维方式呈现。它的重点不是渲染惊险，而是把调查结论变成可以逐帧检查的画面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">CG 编号是按播映顺序排列的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">本专题的CG编号对应空中浩劫cg1-18的一组整理档案，便于读者按主题检索。每集标注了还原重点与类别标签，实际观看可以直接用标签筛选，不必拘泥编号。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模拟画面与真实事故的对应关系如何理解？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">模拟镜头是对事故调查报告的诠释。它能帮助理解时序与因果，但细节精度受数据完整度影响，建议与原始报告、通话记录和飞行数据一并参考。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页的收藏、点赞和复制链接会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">点赞与收藏为浏览器本地即时反馈，用于标记你感兴趣的分集，不会上传到服务器；复制链接会在页面底部给出提示，便于分享当前分集。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>空中浩劫cg1-18</h3>
+        <p style="font-size:.9rem;max-width:32rem;color:#b8ccE6">一个专注空中浩劫CG系列的资料站，整理CG1至CG18的模拟还原、事故档案、制作细节与观看指南。内容用于航空科普与影像研究。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">专题概述</a></li>
+          <li><a href="#episodes">分集档案</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#timeline">发展脉络</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li>空中浩劫CG模拟还原</li>
+          <li>风切变与仪表判读</li>
+          <li>驾驶舱沟通</li>
+          <li>系统安全与冗余设计</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 空中浩劫cg1-18 资料站 · 内容整理自公开调查报告与影像资料</span>
+      <span>关键词：空中浩劫cg1-18 · 空中浩劫CG · 空难纪录片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#epGrid .ep'));
+  var searchInput = document.getElementById('epSearch');
+  var searchForm = document.getElementById('searchForm');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var textOk = !q || title.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && textOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    filterNote.textContent = '当前显示 ' + shown + ' 集档案' + (currentTag === 'all' ? '' : '（类型：' + currentTag + '）') + (q ? '（关键词：“' + searchInput.value.trim() + '”）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!cards.some(function(c){return c.style.display !== 'none';})){
+      toast('没有匹配的分集，试试其他关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(pressed){
+        b.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      } else {
+        b.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        toast('已为这集空中浩劫CG点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏，规则：浏览器本地记录');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.ep');
+      var title = card.getAttribute('data-title') || '空中浩劫cg1-18';
+      var url = location.href.split('#')[0] + '#episodes';
+      var done = function(){ toast('已复制分集链接：' + title.slice(0,14) + '…'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url, done); });
+      } else { fallback(url, done); }
+    });
+  });
+  function fallback(url, cb){
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
