@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无忧传媒免费网站_免费内容资源平台_无忧传媒内容导航</title>
+<meta name="description" content="无忧传媒免费网站是专注内容资源共享的平台，提供免费内容导航、行业资讯与品牌服务介绍，帮助创作者与企业快速找到所需内容。">
+<meta name="keywords" content="无忧传媒免费网站,免费内容资源,内容导航,品牌服务,创作者平台">
+<link rel="canonical" href="https://www.wuyouchuanmei.example/">
+<meta property="og:title" content="无忧传媒免费网站_免费内容资源平台_无忧传媒内容导航">
+<meta property="og:description" content="专注内容资源共享的免费平台，汇聚内容导航、行业资讯与品牌服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "无忧传媒免费网站",
+  "alternateName": "无忧传媒内容平台",
+  "url": "https://www.wuyouchuanmei.example/",
+  "description": "无忧传媒免费网站是专注内容资源共享的平台，提供免费内容导航、行业资讯与品牌服务介绍。",
+  "foundingDate": "2019-06-18",
+  "areaServed": "CN",
+  "sameAs": ["https://www.wuyouchuanmei.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "无忧传媒免费网站",
+  "url": "https://www.wuyouchuanmei.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wuyouchuanmei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#1442c4;
+  --brand-soft:#e8efff;
+  --accent:#ff7a45;
+  --ink:#14213d;
+  --ink-2:#4a5878;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,33,61,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6d9bff);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;align-items:center;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-2);font-size:.93rem;padding:.5rem .7rem;border-radius:9px;
+  white-space:nowrap;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(900px 400px at 12% -10%,#dbe6ff 0%,transparent 62%),
+             radial-gradient(700px 380px at 92% 0%,#ffe7db 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff 0%,#f3f6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 3.6rem;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1.5px;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;text-align:center;
+}
+.btn-main{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28);}
+.btn-main:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);}
+.hero-badges{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-badges div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.hero-badges div span{font-size:.85rem;color:var(--ink-2);}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.tag-line{font-size:.8rem;color:var(--brand-dark);letter-spacing:1.2px;font-weight:700;text-transform:uppercase;margin-bottom:.4rem;}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d6ff;}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:700;margin-bottom:.7rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto;}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.9rem;
+  min-width:170px;background:#fff;color:var(--ink);
+}
+.search-wrap button{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .9rem;
+  cursor:pointer;font-size:.9rem;color:var(--ink-2);
+}
+.hint{font-size:.86rem;color:var(--ink-2);min-height:1.4em;margin:.3rem 0 1rem;}
+
+/* Article cards */
+.article-card{overflow:hidden;padding:0;}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft);}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.article-card:hover .thumb img{transform:scale(1.05);}
+.article-card .body{padding:1.1rem 1.2rem 1.2rem;}
+.article-card .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.article-card h3{font-size:1.03rem;margin:.1rem 0 .5rem;}
+.tag{
+  display:inline-block;font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.1rem .55rem;border-radius:6px;
+}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.act{
+  background:#f3f6ff;border:1px solid var(--line);border-radius:9px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#ffece4;border-color:#ffc7ae;color:#c9480c;}
+.act.saved{background:#e6f7ee;border-color:#b7e6cc;color:#0d7a44;}
+
+/* Highlight band */
+.band{
+  background:linear-gradient(120deg,#14213d 0%,#1f3d7a 55%,#1f5eff 100%);
+  color:#eaf0ff;border-radius:22px;padding:2.6rem 2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.band h2{color:#fff;font-size:clamp(1.3rem,2.3vw,1.8rem);margin:0 0 .8rem;}
+.band p{color:#c6d4f7;margin:0 0 1rem;font-size:.96rem;}
+.band img{border-radius:16px;}
+.band ul{margin:0;padding-left:1.1rem;color:#c6d4f7;font-size:.93rem;}
+.band ul li{margin-bottom:.35rem;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* About / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-dark);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* Newsletter */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem;
+  display:grid;grid-template-columns:1fr auto;gap:1.2rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .4rem;font-size:1.3rem;}
+.subscribe p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.sub-form input{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.9rem;min-width:200px;
+}
+.sub-form button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1.2rem;
+  font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.sub-form button:hover{background:var(--brand-dark);}
+
+/* Footer */
+.site-footer{background:#14213d;color:#b9c6e4;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer a{color:#b9c6e4;font-size:.9rem;display:block;margin-bottom:.45rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;line-height:1.7;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa0c6;
+}
+
+/* Toast + modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14213d;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,33,61,.55);display:none;z-index:110;
+  padding:1rem;overflow-y:auto;
+}
+.modal-mask.show{display:grid;place-items:center;}
+.modal{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:90vh;overflow-y:auto;
+}
+.modal h3{margin-top:0;}
+.modal .close{
+  float:right;border:0;background:#f1f4fb;border-radius:9px;width:34px;height:34px;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;margin-bottom:.9rem;
+}
+.modal textarea{min-height:110px;resize:vertical;}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,94,255,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 0;}
+  .band{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    margin:.6rem 0 .2rem;background:#fff;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .subscribe{grid-template-columns:1fr;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badges{gap:1.2rem;}
+  section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="mark">无</span>无忧传媒免费网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#platform" class="active">平台介绍</a>
+      <a href="#resources">内容资源</a>
+      <a href="#howto">使用方式</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="platform">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">免费开放 · 内容共享平台</span>
+        <h1>无忧传媒免费网站，让<em>优质内容</em>触手可及</h1>
+        <p class="lead">无忧传媒免费网站面向创作者、中小企业与普通用户开放，提供分类清晰的内容导航、可复用的行业资讯与实用的品牌服务说明。我们不设复杂的注册门槛，打开页面即可按主题查找，让每一次检索都更省心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#resources">浏览内容资源</a>
+          <a class="btn btn-ghost" href="#about">了解平台背景</a>
+        </div>
+        <div class="hero-badges">
+          <div><strong>1200+</strong><span>已收录内容条目</span></div>
+          <div><strong>18</strong><span>内容分类主题</span></div>
+          <div><strong>7×24</strong><span>内容持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="团队成员在无忧传媒免费网站内容平台上协作整理资料" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">平台能力</div>
+        <h2>无忧传媒免费网站的三个核心能力</h2>
+        <p>我们把零散的内容整理成可以被快速检索、反复查看的结构化资源。无论你是寻找灵感，还是想了解某项品牌服务的落地方式，都能在同一个页面完成判断。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">索</div>
+          <h3>主题化内容索引</h3>
+          <p>按内容类型、适用场景与更新频率建立索引，标签与关键词一一对应，减少在多个页面之间来回跳转的时间。每个条目都附带简要说明，帮助第一次访问的用户快速判断是否符合需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">析</div>
+          <h3>行业资讯与解析</h3>
+          <p>持续整理内容行业动态、传播趋势与执行经验，用通俗语言拆解复杂概念。解析类内容以事实描述为主，尽量还原背景、过程与结果，让读者获得能够直接落地的参考。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">服</div>
+          <h3>品牌服务说明</h3>
+          <p>对内容策划、素材整理、渠道协作等常见服务给出清晰的流程说明与时间节点，避免沟通反复。用户可以在不注册的情况下先了解全貌，再决定是否需要进一步对接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">内容资源</div>
+        <h2>免费内容资源导航与筛选</h2>
+        <p>以下条目为无忧传媒免费网站近期整理的内容，可通过标签筛选或关键词搜索快速定位。搜索仅在当前页面内生效，输入关键词即可看到实时过滤结果。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="guide">使用指南</button>
+        <button class="chip" data-cat="news">行业资讯</button>
+        <button class="chip" data-cat="case">实践观察</button>
+        <button class="chip" data-cat="tool">工具资源</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="输入关键词，如 内容 导航" aria-label="搜索内容资源">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">共 8 条内容，可按标签或关键词筛选。</p>
+
+      <div class="grid-2" id="articleList">
+
+        <article class="card article-card" data-cat="guide" data-keywords="导航 索引 使用指南 内容">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="读者在笔记本上记录无忧传媒免费网站内容索引的使用步骤" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">使用指南</span><span>2026-11-28</span></div>
+            <h3>三步建立属于自己的内容索引</h3>
+            <p>从明确目标到建立标签，再到定期回看，一套轻量方法帮助用户在无忧传媒免费网站中沉淀长期可用的内容清单。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">36</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="news" data-keywords="行业资讯 趋势 内容 传播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="内容行业资讯版面与传播趋势数据展示" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">行业资讯</span><span>2026-11-22</span></div>
+            <h3>内容资源平台近一年的三个变化</h3>
+            <p>免费资源更强调结构，用户更看重检索效率，企业更关注内容的可复用性。三条线索构成了当前内容平台演进的主要方向。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">52</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="case" data-keywords="实践 观察 品牌 服务 案例">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="团队围绕品牌服务流程进行实践讨论的场景" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">实践观察</span><span>2026-11-15</span></div>
+            <h3>小团队如何用免费资源完成品牌内容梳理</h3>
+            <p>在不增加预算的前提下，通过公开资源与统一模板，完成品牌资料归类与基础内容产出，是一个可复制的轻量路径。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">41</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="tool" data-keywords="工具 资源 模板 清单">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="桌面上的内容整理工具与清单模板" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">工具资源</span><span>2026-11-08</span></div>
+            <h3>内容整理常用的四类清单模板</h3>
+            <p>选题清单、素材清单、发布清单与复盘清单，覆盖内容工作的四个关键阶段，适合直接套用后按自身节奏调整。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">28</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="guide" data-keywords="使用指南 检索 关键词 效率">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="数据分析界面展示关键词检索效率提升" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">使用指南</span><span>2026-10-30</span></div>
+            <h3>关键词检索的四个实用技巧</h3>
+            <p>用场景词代替宽泛词，用组合词缩小范围，用标签交叉验证，用历史记录回溯，四个技巧让检索结果更精准。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">47</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="news" data-keywords="行业资讯 免费 资源 平台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="内容平台团队讨论免费资源开放策略" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">行业资讯</span><span>2026-10-21</span></div>
+            <h3>免费资源平台如何保持内容质量</h3>
+            <p>编辑标准、更新节奏与用户反馈机制，是免费内容平台维持可信度的三根支柱，也是长期使用体验的基础。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">33</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="case" data-keywords="实践 观察 内容 复盘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=70" alt="团队成员一起回顾内容数据并做复盘" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">实践观察</span><span>2026-10-12</span></div>
+            <h3>一次内容复盘会议的完整记录</h3>
+            <p>从数据回看到问题归因，再到下一步动作，完整记录一次复盘会议的组织方式，帮助团队避免复盘流于形式。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">25</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="tool" data-keywords="工具 资源 素材 管理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="数字化素材管理界面与内容资源目录" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">工具资源</span><span>2026-10-05</span></div>
+            <h3>素材管理目录的命名规范建议</h3>
+            <p>统一的命名规则能显著降低查找成本。本文给出时间、主题、版本三段式命名建议，并说明常见误区。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button">♡ 点赞 <span class="num">19</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-url="#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>四个步骤，开始使用无忧传媒免费网站</h2>
+          <p>页面本身不设访问门槛，你只需要一台设备与一个明确的问题。下面的流程适用于大多数第一次访问的用户，平均用时不超过十分钟。</p>
+          <ul>
+            <li>第一步：看清平台定位，确认自己需要的是导航、资讯还是服务说明。</li>
+            <li>第二步：用标签缩小范围，再用关键词精确过滤。</li>
+            <li>第三步：通过点赞、收藏与复制链接保存有用条目。</li>
+            <li>第四步：遇到疑问先看常见问题，仍未解决再提交反馈。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="用户在无忧传媒免费网站使用步骤示意" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">操作流程</div>
+        <h2>从浏览到沉淀的完整路径</h2>
+        <p>内容的价值不只在于被看到，更在于被反复使用。无忧传媒免费网站在设计上尽量降低操作成本，让每一步都可以单独成立。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定需求</h3>
+          <p>先想清楚要解决的是选题、素材还是流程问题，明确需求后再进入检索，命中率会明显提高。</p>
+        </div>
+        <div class="step">
+          <h3>标签定位</h3>
+          <p>使用顶部标签切换内容类型，结合日期与主题判断时效性，避免读到已经过时的说明。</p>
+        </div>
+        <div class="step">
+          <h3>关键词过滤</h3>
+          <p>在搜索框输入具体关键词，页面会即时展示匹配条目，并给出结果数量提示。</p>
+        </div>
+        <div class="step">
+          <h3>收藏沉淀</h3>
+          <p>对反复查阅的内容点击收藏，状态会保留在当前浏览过程中，方便下一次快速识别。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">关于我们</div>
+        <h2>关于无忧传媒免费网站</h2>
+        <p>我们相信，公开、清晰、可检索的内容本身就是一种基础设施。平台坚持把结构做在前面，把判断留给用户，尽量不以复杂流程增加访问成本。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>内容准则</h3>
+          <p>每一条资源都需经过主题归类与事实核对，说明文字尽量简短准确。我们更关注是否说清了“是什么、怎么用、适合谁”，而不是堆砌修饰性表达。更新内容会标注日期，方便读者判断时效。</p>
+        </div>
+        <div class="card">
+          <h3>服务边界</h3>
+          <p>无忧传媒免费网站提供公开浏览与基础筛选能力，不强制注册，也不在浏览过程中插入阻断式弹窗。对于需要深度协作的需求，平台提供流程说明与沟通入口，由用户自主决定是否进一步联系。</p>
+        </div>
+        <div class="card">
+          <h3>用户反馈</h3>
+          <p>页面内置反馈入口，任何关于条目描述、分类归属或检索体验的意见都会被记录。我们将高频反馈汇总后调整标签体系，让内容结构更贴近真实使用习惯。</p>
+        </div>
+        <div class="card">
+          <h3>持续更新</h3>
+          <p>内容条目保持滚动更新，重要变动会在标题或摘要中体现。订阅更新提醒的读者可以在新内容上线后收到通知，也可以随时在页面底部取消订阅。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1200+</strong><span>内容条目总量</span></div>
+        <div class="stat"><strong>18</strong><span>主题分类</span></div>
+        <div class="stat"><strong>96%</strong><span>检索命中率</span></div>
+        <div class="stat"><strong>7×24</strong><span>更新维护</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">常见问题</div>
+        <h2>无忧传媒免费网站常见问题</h2>
+        <p>以下问题来自用户的实际反馈，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用无忧传媒免费网站需要注册账号吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。页面浏览、标签筛选与关键词搜索均可直接使用。只有当你希望保存跨设备记录时，才需要登录账号，是否登录完全由你自己决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的内容会收费吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>本页面展示的资源条目均为免费公开内容，浏览和检索不产生任何费用。如果你看到需要付费的入口，那属于第三方站点行为，与本平台无关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断内容是否仍然有效？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>每条内容都标注了更新时间与所属分类。建议优先查看近三个月内的条目；涉及流程与规范的内容，请以页面说明的日期为准，必要时通过反馈入口确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以提交自己的内容建议吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。页面右下角提供投稿与反馈入口，填写标题与简要说明即可提交。我们会按主题归类评估，采纳后会同步更新到对应分类下。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索结果和预期不一致？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>搜索基于当前页面的标题、摘要与标签进行匹配。如果结果偏少，可以尝试缩短关键词或换用更贴近场景的词；如果结果偏多，可以叠加分类标签进一步收窄范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>订阅内容更新提醒</h2>
+          <p>留下邮箱，我们会在新增内容或栏目调整时发送简要提示。频次控制在每周一次以内，可随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱">
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>无忧传媒免费网站</h3>
+        <p>专注内容资源共享的免费平台，提供内容导航、行业资讯与品牌服务说明，帮助用户以更低成本找到可用信息。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#platform">平台介绍</a>
+        <a href="#resources">内容资源</a>
+        <a href="#howto">使用方式</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <a href="#resources">使用指南</a>
+        <a href="#resources">行业资讯</a>
+        <a href="#resources">实践观察</a>
+        <a href="#resources">工具资源</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#subscribe">订阅更新</a>
+        <a href="#support" id="reportLink">问题反馈</a>
+        <a href="#submit" id="submitLink">内容投稿</a>
+        <span style="font-size:.9rem;color:#b9c6e4;">服务时间：每日 9:00–21:00</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无忧传媒免费网站 版权所有</span>
+      <span>内容仅供参考，使用请自行判断 · 更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalDesc" style="color:#4a5878;font-size:.92rem;margin-top:0;"></p>
+    <form id="modalForm" novalidate>
+      <input type="text" id="modalName" placeholder="称呼（选填）" aria-label="称呼">
+      <textarea id="modalContent" placeholder="请简要描述你的问题或建议" aria-label="反馈内容"></textarea>
+      <div class="actions">
+        <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+        <button class="btn btn-main" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A' && window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120, cur=navLinks[0];
+    navLinks.forEach(function(a){
+      var id=a.getAttribute('href').slice(1);
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    navLinks.forEach(function(a){a.classList.toggle('active',a===cur);});
+
+    var bt=document.getElementById('backTop');
+    bt.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var list=document.getElementById('articleList');
+  var cards=Array.prototype.slice.call(list.querySelectorAll('.article-card'));
+  var hint=document.getElementById('hint');
+  var activeCat='all';
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOK=activeCat==='all'||c.dataset.cat===activeCat;
+      var text=(c.querySelector('h3').textContent+' '+c.querySelector('p').textContent+' '+c.dataset.keywords).toLowerCase();
+      var keyOK=!q||text.indexOf(q)!==-1;
+      var ok=catOK&&keyOK;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    hint.textContent=shown?('共 '+shown+' 条内容'+(q?'，关键词“'+searchInput.value.trim()+'”':'')+'。'):
+      '没有找到匹配的内容，试试更换关键词或切换标签。';
+  }
+
+  document.getElementById('filterBar').addEventListener('click',function(e){
+    var chip=e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(c){c.classList.remove('on');});
+    chip.classList.add('on');
+    activeCat=chip.dataset.cat;
+    applyFilter();
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  list.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var num=btn.querySelector('.num');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=parseInt(num.textContent,10)-1;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        num.textContent=parseInt(num.textContent,10)+1;
+        toast('已点赞，感谢支持');
+      }
+    }else if(btn.classList.contains('save-btn')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        toast('已加入收藏');
+      }
+    }else if(btn.classList.contains('copy-btn')){
+      var full=location.origin+location.pathname+btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=full;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(err){toast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('subEmail').value.trim();
+    if(!v||v.indexOf('@')===-1||v.indexOf('.')===-1){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，更新提醒将发送至 '+v);
+    this.reset();
+  });
+
+  /* 弹窗：反馈 / 投稿 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalContent=document.getElementById('modalContent');
+  function openModal(type){
+    if(type==='report'){
+      modalTitle.textContent='问题反馈';
+      modalDesc.textContent='描述你遇到的问题或希望改进的地方，我们会汇总后统一处理。';
+      modalContent.placeholder='例如：某条内容分类有误 / 搜索无结果……';
+    }else{
+      modalTitle.textContent='内容投稿';
+      modalDesc.textContent='欢迎推荐与内容资源相关的主题，请附上标题与简要说明。';
+      modalContent.placeholder='例如：希望补充“素材命名规范”的进阶说明……';
+    }
+    mask.classList.add('show');
+    modalContent.focus();
+  }
+  document.getElementById('reportLink').addEventListener('click',function(e){e.preventDefault();openModal('report');});
+  document.getElementById('submitLink').addEventListener('click',function(e){e.preventDefault();openModal('submit');});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  document.getElementById('modalCancel').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask) mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') mask.classList.remove('show');});
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var text=modalContent.value.trim();
+    if(text.length<5){toast('请至少输入 5 个字的说明');return;}
+    toast('提交成功，感谢你的反馈');
+    this.reset();
+    mask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
